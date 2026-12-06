@@ -1,44 +1,9 @@
 {
   "username": "iamdpsingh",
   "source": "https://github.com/users/iamdpsingh/contributions",
-  "fetched_on": "2026-12-05",
-  "total": 5481,
+  "fetched_on": "2026-12-06",
+  "total": 5503,
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "level": 0,
@@ -486,18 +451,18 @@
     },
     {
       "date": "2026-03-06",
-      "level": 1,
-      "count": 2
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2026-03-07",
-      "level": 1,
-      "count": 12
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2026-03-08",
-      "level": 1,
-      "count": 5
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2026-03-09",
@@ -516,8 +481,8 @@
     },
     {
       "date": "2026-03-12",
-      "level": 1,
-      "count": 8
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2026-03-13",
@@ -717,22 +682,22 @@
     {
       "date": "2026-04-21",
       "level": 1,
-      "count": 12
+      "count": 3
     },
     {
       "date": "2026-04-22",
-      "level": 1,
-      "count": 22
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2026-04-23",
-      "level": 1,
-      "count": 9
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2026-04-24",
-      "level": 1,
-      "count": 1
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2026-04-25",
@@ -867,7 +832,7 @@
     {
       "date": "2026-05-21",
       "level": 1,
-      "count": 3
+      "count": 2
     },
     {
       "date": "2026-05-22",
@@ -1237,7 +1202,7 @@
     {
       "date": "2026-08-03",
       "level": 1,
-      "count": 6
+      "count": 4
     },
     {
       "date": "2026-08-04",
@@ -1337,7 +1302,7 @@
     {
       "date": "2026-08-23",
       "level": 1,
-      "count": 6
+      "count": 5
     },
     {
       "date": "2026-08-24",
@@ -1362,7 +1327,7 @@
     {
       "date": "2026-08-28",
       "level": 1,
-      "count": 15
+      "count": 14
     },
     {
       "date": "2026-08-29",
@@ -1422,7 +1387,7 @@
     {
       "date": "2026-09-09",
       "level": 1,
-      "count": 20
+      "count": 18
     },
     {
       "date": "2026-09-10",
@@ -1462,7 +1427,7 @@
     {
       "date": "2026-09-17",
       "level": 1,
-      "count": 2
+      "count": 1
     },
     {
       "date": "2026-09-18",
@@ -1487,12 +1452,12 @@
     {
       "date": "2026-09-22",
       "level": 1,
-      "count": 8
+      "count": 7
     },
     {
       "date": "2026-09-23",
       "level": 1,
-      "count": 13
+      "count": 12
     },
     {
       "date": "2026-09-24",
@@ -1502,12 +1467,12 @@
     {
       "date": "2026-09-25",
       "level": 1,
-      "count": 13
+      "count": 12
     },
     {
       "date": "2026-09-26",
       "level": 1,
-      "count": 9
+      "count": 7
     },
     {
       "date": "2026-09-27",
@@ -1857,7 +1822,12 @@
     {
       "date": "2026-12-05",
       "level": 1,
-      "count": 31
+      "count": 74
+    },
+    {
+      "date": "2026-12-06",
+      "level": 1,
+      "count": 60
     }
   ]
 }
