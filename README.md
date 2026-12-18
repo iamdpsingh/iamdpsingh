@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=820&lines=Data+%26+AI+Systems+Engineer;GCP+%C2%B7+BigQuery+%C2%B7+PySpark+%C2%B7+dbt+%C2%B7+Terraform;Open+Source+Contributor+%E2%80%94+Great+Expectations%2C+Dask+%26+GraphQL-core" alt="Data & AI Systems Engineer — GCP, BigQuery, PySpark, dbt, Terraform — Open Source Contributor" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Data+%26+AI+Systems+Engineer;GCP+%C2%B7+BigQuery+%C2%B7+PySpark+%C2%B7+dbt+%C2%B7+Terraform;Cloud+Lakehouses+%C2%B7+ETL%2FELT+%C2%B7+Agentic+AI" alt="Data & AI Systems Engineer — GCP, BigQuery, PySpark, dbt, Terraform — Cloud Lakehouses, ETL/ELT, Agentic AI" />
 </p>
 
 <p align="center">
