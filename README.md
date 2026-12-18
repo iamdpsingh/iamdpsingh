@@ -7,6 +7,7 @@
   <a href="https://iamdpsingh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Portfolio" /></a>
   <a href="mailto:dhruvpratapsingh30.official2.o@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Remote-IST%20%C2%B7%20EU%2FUS--East%20Overlap-F97316?style=flat-square" alt="Remote — IST with EU and US-East Overlap" />
+  <img src="https://komarev.com/ghpvc/?username=iamdpsingh&label=Profile+Views&color=F97316&style=flat-square&labelColor=161B22" alt="Profile views" />
 </p>
 
 ---
