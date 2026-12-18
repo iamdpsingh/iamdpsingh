@@ -1,32 +1,20 @@
 # Instructions for AI editors
 
-Read `docs/EDITING_GUIDE.md` before editing. This is a GitHub profile README.
-The owner's latest request explicitly restores the original design from before
-this chat's edits (baseline commit `6f86ae0`), superseding the monochrome and
-terminal-style experiments.
+This is Dhruv Pratap Singh's GitHub profile repository (`iamdpsingh/iamdpsingh`).
+The owner's latest directive optimizes this profile for US/EU remote hiring in
+Data Engineering, AI Engineering, and System Design roles.
 
-- Preserve the original charcoal/red/orange waves, typing effects, social badges,
-  technology grids, project-card table, and contribution-art sections.
-- Edit `templates/profile.md` for the original layout and existing project cards.
-- Add new project cards in `data/additional-projects.json`, then run
-  `python3 scripts/build_profile.py`. Do not hard-code new cards into README.md.
-- Preserve dates, evidence labels, caveats, and sources for project claims.
-  Coverage is not completion; dated counts are not live counts; simulations are
-  not production recoveries; reported tests are not independently rerun tests.
-- Never invent a repository link: Rolewisp uses the supplied application URL.
-- `docs/PROJECT_EVIDENCE.md` is generated from the additional-project evidence.
-- The owner removed the sketch/halftone avatar card, capability manifest, SQL bio,
-  and project DAG. Do not reintroduce them unless explicitly requested.
-- Keep contribution counts factual and dated; never relabel them as uptime,
-  SLA compliance, token usage, or evaluation metrics.
-- Use only the original reviewed image hosts and inline layout styles. No scripts,
-  iframes, event handlers, unreviewed image services, or executable downloaded SVGs.
-- Keep action pins and checkout-credential hardening. Validation/render jobs are
-  read-only; the trusted-main publish job may change only generated README,
-  contribution JSON, and project-evidence documentation.
-- Contribution art retained from the original design is labeled as snapshots.
-  Only the dated contribution JSON summary is independently refreshed here.
+- Keep `templates/profile.md` (and generated `README.md`) clean, concise,
+  scannable in 10 seconds, and strictly structured into the 5 core sections:
+  1) Header & Positioning, 2) Merged Open Source Contributions,
+  3) Featured Production Systems (Pinned 6 table), 4) Remote Engineering Standards,
+  5) Core Tech Stack & Contact.
+- Do not reintroduce animated GIFs, snake grids, 35+ icon walls, high-school
+  education, beginner certificates, or Arduino/IoT hardware projects.
+- Edit `templates/profile.md` and run `python3 scripts/build_profile.py` rather
+  than hand-editing `README.md` alone.
+- Keep `docs/PROJECT_EVIDENCE.md` generated from `data/additional-projects.json`
+  with all dates, evidence labels, caveats, and sources intact.
+- Keep action pins and checkout-credential hardening in `.github/workflows/`.
 - Run `python3 scripts/build_profile.py`, `python3 scripts/validate_profile.py`,
   `python3 -m unittest discover -s tests -v`, and `git diff --check` after edits.
-- Verify the new cards and source links in the rendered original layout.
-- Do not commit, push, or change repository settings unless requested.
