@@ -1,6 +1,17 @@
-# Dhruv Pratap Singh
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=780&lines=Data+%26+AI+Systems+Engineer;GCP+%C2%B7+BigQuery+%C2%B7+PySpark+%C2%B7+dbt+%C2%B7+Terraform;Open+Source+Contributor+%E2%80%94+Great+Expectations+%26+Dask" alt="Data & AI Systems Engineer — GCP, BigQuery, PySpark, dbt, Terraform — Open Source Contributor" />
+</p>
 
-**Data & AI Systems Engineer** specializing in GCP data platforms, reliable ETL/ELT pipelines, lakehouses, and deterministic AI workflows.
+<p align="center">
+  <a href="https://www.linkedin.com/in/dhruvpratapsingh30/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="https://iamdpsingh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Portfolio" /></a>
+  <a href="mailto:dhruvpratapsingh30.official2.o@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Remote-IST%20%C2%B7%20EU%2FUS--East%20Overlap-F97316?style=flat-square" alt="Remote — IST with EU and US-East Overlap" />
+</p>
+
+---
+
+**Dhruv Pratap Singh** — **Data & AI Systems Engineer** specializing in GCP data platforms, reliable ETL/ELT pipelines, lakehouses, and deterministic AI workflows.
 Built for async remote teams across US/EU time zones — Infrastructure as Code, CI/CD, Architecture Decision Records, and automated tests by default.
 
 ## Merged Open Source Contributions
@@ -27,11 +38,55 @@ Built for async remote teams across US/EU time zones — Infrastructure as Code,
 - **Written System Design & ADRs:** Concise `docs/SYSTEM_DESIGN.md` specifications and Architecture Decision Records documenting failure modes, trade-offs, and recovery paths for async review.
 - **Async Video Walkthroughs:** Short architecture and code walkthroughs paired with 2-command local quickstarts so distributed reviewers can verify systems without synchronous hand-holding.
 
-## Core Tech Stack & Contact
+## Core Tech Stack
 
-- **Languages & Databases:** Python · SQL (Query Tuning, Window Functions, Indexing) · PostgreSQL · Google BigQuery · Redis
-- **Lakehouse & Streaming:** PySpark · Databricks · Delta Lake · Unity Catalog · Apache Beam · GCP (GCS, Pub/Sub, Cloud Run)
-- **Orchestration & DevOps:** Apache Airflow · dbt · FastAPI · Docker · Terraform · Git · GitHub Actions (CI/CD) · pytest · mypy
-- **Data Engineering & AI:** ETL/ELT Pipelines · Star Schema Modeling · Agentic AI Policy Workflows · Schema & DLQ Checks
+**Languages & Databases**
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![SQL](https://img.shields.io/badge/SQL%20(Tuning%20%C2%B7%20Window%20%C2%B7%20Indexing)-0D1117?style=flat-square&logo=postgresql&logoColor=94A3B8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
+![BigQuery](https://img.shields.io/badge/Google%20BigQuery-0D1117?style=flat-square&logo=googlebigquery&logoColor=669DF6)
+![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=DC382D)
 
-[LinkedIn](https://www.linkedin.com/in/dhruvpratapsingh30/) · [Portfolio](https://iamdpsingh.vercel.app/) · [Email](mailto:dhruvpratapsingh30.official2.o@gmail.com)
+**Lakehouse & Streaming**
+![PySpark](https://img.shields.io/badge/PySpark-0D1117?style=flat-square&logo=apachespark&logoColor=E25A1C)
+![Databricks](https://img.shields.io/badge/Databricks-0D1117?style=flat-square&logo=databricks&logoColor=FF3621)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-0D1117?style=flat-square&logo=databricks&logoColor=00ADD4)
+![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-0D1117?style=flat-square&logo=databricks&logoColor=F97316)
+![Apache Beam](https://img.shields.io/badge/Apache%20Beam-0D1117?style=flat-square&logo=apache&logoColor=E25A1C)
+![GCP](https://img.shields.io/badge/GCP%20(GCS%20%C2%B7%20Pub%2FSub%20%C2%B7%20Cloud%20Run)-0D1117?style=flat-square&logo=googlecloud&logoColor=4285F4)
+
+**Orchestration & DevOps**
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-0D1117?style=flat-square&logo=apacheairflow&logoColor=017CEE)
+![dbt](https://img.shields.io/badge/dbt-0D1117?style=flat-square&logo=dbt&logoColor=FF694B)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=flat-square&logo=terraform&logoColor=844FBA)
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF)
+![pytest](https://img.shields.io/badge/pytest-0D1117?style=flat-square&logo=pytest&logoColor=0A9EDC)
+![mypy](https://img.shields.io/badge/mypy-0D1117?style=flat-square&logo=python&logoColor=F97316)
+
+**Data Engineering & AI**
+![ETL/ELT Pipelines](https://img.shields.io/badge/ETL%2FELT%20Pipelines-0D1117?style=flat-square&color=1E293B)
+![Star Schema Modeling](https://img.shields.io/badge/Star%20Schema%20Modeling-0D1117?style=flat-square&color=1E293B)
+![Agentic AI Policy Workflows](https://img.shields.io/badge/Agentic%20AI%20Policy%20Workflows-0D1117?style=flat-square&color=1E293B)
+![Schema & DLQ Checks](https://img.shields.io/badge/Schema%20%26%20DLQ%20Checks-0D1117?style=flat-square&color=1E293B)
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=iamdpsingh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=F97316&icon_color=EF4444&text_color=E6EDF3" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=iamdpsingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=E6EDF3&langs_count=6&hide=jupyter%20notebook,html,css" height="165" alt="Top languages" />
+</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamdpsingh/iamdpsingh/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamdpsingh/iamdpsingh/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/iamdpsingh/iamdpsingh/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" width="100%" />
+  </picture>
+</div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,50:EF4444,100:050505&height=80&section=footer" width="100%" alt="" />
+</p>

@@ -74,7 +74,7 @@ class ProfileDataTests(unittest.TestCase):
         self.assertEqual(snapshot['total'], sum(day['count'] for day in snapshot['days']))
         self.assertEqual(snapshot['source'], 'https://github.com/users/iamdpsingh/contributions')
 
-    def test_clean_remote_profile_and_evidence_are_preserved(self):
+    def test_remote_profile_25_75_layout_and_evidence_are_preserved(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             (root / 'data').mkdir()
@@ -90,8 +90,8 @@ class ProfileDataTests(unittest.TestCase):
                 self.assertEqual(once, (root / 'README.md').read_text())
                 projects = build_profile.project_catalog()
             self.assertEqual(once, template)
-            # Clean remote-hiring sections present, legacy clutter removed
             for expected in (
+                'readme-typing-svg.demolab.com',
                 'Merged Open Source Contributions',
                 'great_expectations/pull/12258',
                 'great_expectations/pull/12259',
@@ -101,10 +101,23 @@ class ProfileDataTests(unittest.TestCase):
                 'iamdpsingh/V-Index',
                 'Enterprise-Databricks-Lakehouse-Real-Time-Data-Intelligence-Platform',
                 'Remote Engineering Standards',
-                'Core Tech Stack & Contact',
+                'Core Tech Stack',
+                'github-readme-stats-eight-theta.vercel.app',
+                'github-contribution-grid-snake',
+                'capsule-render.vercel.app',
             ):
                 self.assertIn(expected, once)
-            for forbidden in ('capsule-render', 'readme-typing-svg', 'gitartwork.svg', 'Class XII', 'Arduino'):
+            # Ensure student/legacy clutter stays removed
+            for forbidden in (
+                'Class XII',
+                'NPTEL',
+                'Arduino',
+                'Raspberry Pi',
+                'OpenCV',
+                'gitartwork.svg',
+                'streak-stats',
+                '.gif',
+            ):
                 self.assertNotIn(forbidden, once)
             evidence = (root / 'docs/PROJECT_EVIDENCE.md').read_text()
             for project in projects:
