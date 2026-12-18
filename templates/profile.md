@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=780&lines=Data+%26+AI+Systems+Engineer;GCP+%C2%B7+BigQuery+%C2%B7+PySpark+%C2%B7+dbt+%C2%B7+Terraform;Open+Source+Contributor+%E2%80%94+Great+Expectations+%26+Dask" alt="Data & AI Systems Engineer — GCP, BigQuery, PySpark, dbt, Terraform — Open Source Contributor" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&width=820&lines=Data+%26+AI+Systems+Engineer;GCP+%C2%B7+BigQuery+%C2%B7+PySpark+%C2%B7+dbt+%C2%B7+Terraform;Open+Source+Contributor+%E2%80%94+Great+Expectations%2C+Dask+%26+GraphQL-core" alt="Data & AI Systems Engineer — GCP, BigQuery, PySpark, dbt, Terraform — Open Source Contributor" />
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@ Built for async remote teams across US/EU time zones — Infrastructure as Code,
 
 ## Merged Open Source Contributions
 
+- **[GraphQL-core PR #330 (Merged)](https://github.com/graphql-python/graphql-core/pull/330)** — Split cached execution benchmarks into cold and warm cases (`test_execute_basic_sync_cold` / `test_execute_basic_async_cold`) preserving CodSpeed history and isolating fresh schema setup.
 - **[Great Expectations PR #12258 (Merged)](https://github.com/fivetran/great_expectations/pull/12258)** — SQL row-condition parsing fix restoring single-quoted conditions while preserving newline validation and regression tests.
 - **[Great Expectations PR #12259 (Merged)](https://github.com/fivetran/great_expectations/pull/12259)** — Static typing / `mypy` fixes across core datasource test modules.
 - **[Dask PR #12608 (Merged)](https://github.com/dask/dask/pull/12608)** — Security documentation warning against unsafe pickle deserialization in `to_npy_stack` / `from_npy_stack`.

@@ -93,6 +93,7 @@ class ProfileDataTests(unittest.TestCase):
             for expected in (
                 'readme-typing-svg.demolab.com',
                 'Merged Open Source Contributions',
+                'graphql-core/pull/330',
                 'great_expectations/pull/12258',
                 'great_expectations/pull/12259',
                 'dask/dask/pull/12608',
