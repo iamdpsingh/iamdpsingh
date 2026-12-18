@@ -41,37 +41,49 @@ Built for async remote teams across US/EU time zones — Infrastructure as Code,
 
 ## Core Tech Stack
 
-**Languages & Databases**
+**Languages & Databases**<br/>
 ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
-![SQL](https://img.shields.io/badge/SQL%20(Tuning%20%C2%B7%20Window%20%C2%B7%20Indexing)-0D1117?style=flat-square&logo=postgresql&logoColor=94A3B8)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=94A3B8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
-![BigQuery](https://img.shields.io/badge/Google%20BigQuery-0D1117?style=flat-square&logo=googlebigquery&logoColor=669DF6)
+![BigQuery](https://img.shields.io/badge/BigQuery-0D1117?style=flat-square&logo=googlebigquery&logoColor=669DF6)
 ![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=DC382D)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0D1117?style=flat-square&logo=sqlalchemy&logoColor=D71F00)
+![Alembic](https://img.shields.io/badge/Alembic-0D1117?style=flat-square&logo=python&logoColor=94A3B8)
 
-**Lakehouse & Streaming**
-![PySpark](https://img.shields.io/badge/PySpark-0D1117?style=flat-square&logo=apachespark&logoColor=E25A1C)
+**Cloud, Lakehouse & Streaming**<br/>
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-0D1117?style=flat-square&logo=googlecloud&logoColor=4285F4)
+![GCS](https://img.shields.io/badge/Cloud%20Storage-0D1117?style=flat-square&logo=googlecloudstorage&logoColor=4285F4)
+![Pub/Sub](https://img.shields.io/badge/Pub%2FSub-0D1117?style=flat-square&logo=googlecloud&logoColor=4285F4)
+![Cloud Run](https://img.shields.io/badge/Cloud%20Run-0D1117?style=flat-square&logo=googlecloud&logoColor=4285F4)
+![Dataflow](https://img.shields.io/badge/Dataflow-0D1117?style=flat-square&logo=googlecloud&logoColor=669DF6)
+![Apache Beam](https://img.shields.io/badge/Apache%20Beam-0D1117?style=flat-square&logo=apache&logoColor=E25A1C)
 ![Databricks](https://img.shields.io/badge/Databricks-0D1117?style=flat-square&logo=databricks&logoColor=FF3621)
+![PySpark](https://img.shields.io/badge/PySpark-0D1117?style=flat-square&logo=apachespark&logoColor=E25A1C)
 ![Delta Lake](https://img.shields.io/badge/Delta%20Lake-0D1117?style=flat-square&logo=databricks&logoColor=00ADD4)
 ![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-0D1117?style=flat-square&logo=databricks&logoColor=F97316)
-![Apache Beam](https://img.shields.io/badge/Apache%20Beam-0D1117?style=flat-square&logo=apache&logoColor=E25A1C)
-![GCP](https://img.shields.io/badge/GCP%20(GCS%20%C2%B7%20Pub%2FSub%20%C2%B7%20Cloud%20Run)-0D1117?style=flat-square&logo=googlecloud&logoColor=4285F4)
 
-**Orchestration & DevOps**
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-0D1117?style=flat-square&logo=apacheairflow&logoColor=017CEE)
+**Orchestration, APIs & DevOps**<br/>
+![Apache Airflow](https://img.shields.io/badge/Airflow-0D1117?style=flat-square&logo=apacheairflow&logoColor=017CEE)
 ![dbt](https://img.shields.io/badge/dbt-0D1117?style=flat-square&logo=dbt&logoColor=FF694B)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
 ![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=flat-square&logo=terraform&logoColor=844FBA)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
 ![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF)
 ![pytest](https://img.shields.io/badge/pytest-0D1117?style=flat-square&logo=pytest&logoColor=0A9EDC)
 ![mypy](https://img.shields.io/badge/mypy-0D1117?style=flat-square&logo=python&logoColor=F97316)
 
-**Data Engineering & AI**
-![ETL/ELT Pipelines](https://img.shields.io/badge/ETL%2FELT%20Pipelines-0D1117?style=flat-square&color=1E293B)
-![Star Schema Modeling](https://img.shields.io/badge/Star%20Schema%20Modeling-0D1117?style=flat-square&color=1E293B)
-![Agentic AI Policy Workflows](https://img.shields.io/badge/Agentic%20AI%20Policy%20Workflows-0D1117?style=flat-square&color=1E293B)
-![Schema & DLQ Checks](https://img.shields.io/badge/Schema%20%26%20DLQ%20Checks-0D1117?style=flat-square&color=1E293B)
+**Data Quality, ML & AI Systems**<br/>
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=150458)
+![Dask](https://img.shields.io/badge/Dask-0D1117?style=flat-square&logo=dask&logoColor=FDA061)
+![Great Expectations](https://img.shields.io/badge/Great%20Expectations-0D1117?style=flat-square&logo=python&logoColor=FF6310)
+![GraphQL](https://img.shields.io/badge/GraphQL-0D1117?style=flat-square&logo=graphql&logoColor=E10098)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![RAG](https://img.shields.io/badge/RAG%20%26%20LLMs-0D1117?style=flat-square&color=1E293B)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0D1117?style=flat-square&color=1E293B)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-0D1117?style=flat-square&logo=opentelemetry&logoColor=F5A800)
 
 ---
 
