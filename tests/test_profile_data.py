@@ -93,6 +93,12 @@ class ProfileDataTests(unittest.TestCase):
             for expected in (
                 'readme-typing-svg.demolab.com',
                 'Merged Open Source Contributions',
+                'kubernetes-client/python/pull/2908',
+                'kubernetes-client/python/pull/2890',
+                'kubernetes-client/python/pull/2867',
+                'kubernetes-client/python/pull/2851',
+                'kubernetes-client/python/pull/2850',
+                'lusor-ai/lusor/pull/258',
                 'graphql-core/pull/330',
                 'great_expectations/pull/12258',
                 'great_expectations/pull/12259',
@@ -104,6 +110,7 @@ class ProfileDataTests(unittest.TestCase):
                 'Remote Engineering Standards',
                 'Core Tech Stack',
                 'github-readme-stats-eight-theta.vercel.app',
+                'github-readme-streak-stats.herokuapp.com',
                 'github-contribution-grid-snake',
                 'capsule-render.vercel.app',
             ):
@@ -116,7 +123,6 @@ class ProfileDataTests(unittest.TestCase):
                 'Raspberry Pi',
                 'OpenCV',
                 'gitartwork.svg',
-                'streak-stats',
                 '.gif',
             ):
                 self.assertNotIn(forbidden, once)

@@ -15,12 +15,17 @@
 **Dhruv Pratap Singh** — **Data & AI Systems Engineer** specializing in GCP data platforms, reliable ETL/ELT pipelines, lakehouses, and deterministic AI workflows.
 Built for async remote teams across US/EU time zones — Infrastructure as Code, CI/CD, Architecture Decision Records, and automated tests by default.
 
-## Merged Open Source Contributions
+## Merged Open Source Contributions (10 External Upstream PRs)
 
-- **[GraphQL-core PR #330 (Merged)](https://github.com/graphql-python/graphql-core/pull/330)** — Split cached execution benchmarks into cold and warm cases (`test_execute_basic_sync_cold` / `test_execute_basic_async_cold`) preserving CodSpeed history and isolating fresh schema setup.
-- **[Great Expectations PR #12258 (Merged)](https://github.com/fivetran/great_expectations/pull/12258)** — SQL row-condition parsing fix restoring single-quoted conditions while preserving newline validation and regression tests.
-- **[Great Expectations PR #12259 (Merged)](https://github.com/fivetran/great_expectations/pull/12259)** — Static typing / `mypy` fixes across core datasource test modules.
-- **[Dask PR #12608 (Merged)](https://github.com/dask/dask/pull/12608)** — Security documentation warning against unsafe pickle deserialization in `to_npy_stack` / `from_npy_stack`.
+| Upstream Repository | Merged PR(s) | Engineering Impact | Merged |
+| :--- | :--- | :--- | :--- |
+| **`kubernetes-client/python`** | [#2908](https://github.com/kubernetes-client/python/pull/2908) | Added `mypy` static type-checking CI gate across hand-written client packages (11 files) | Dec 2026 |
+| **`kubernetes-client/python`** | [#2890](https://github.com/kubernetes-client/python/pull/2890) · [#2867](https://github.com/kubernetes-client/python/pull/2867) · [#2851](https://github.com/kubernetes-client/python/pull/2851) · [#2850](https://github.com/kubernetes-client/python/pull/2850) | Added static type annotations across core `kube_config`, `stream`, `aio/watch`, and `leaderelection` packages | Dec 2026 |
+| **`lusor-ai/lusor`** | [#258](https://github.com/lusor-ai/lusor/pull/258) | Contributed PayPal Android agent skill and structured evaluation specification | Dec 2026 |
+| **`graphql-python/graphql-core`** | [#330](https://github.com/graphql-python/graphql-core/pull/330) | Split cached execution benchmarks into cold/warm cases preserving CodSpeed history and isolating fresh schema setup | Dec 2026 |
+| **`fivetran/great_expectations`** | [#12258](https://github.com/fivetran/great_expectations/pull/12258) | Restored single-quoted SQL `row_condition` parsing while preserving newline validation and regression tests | Oct 2026 |
+| **`fivetran/great_expectations`** | [#12259](https://github.com/fivetran/great_expectations/pull/12259) | Resolved static typing / `mypy` errors across core `tests/datasource` modules | Oct 2026 |
+| **`dask/dask`** | [#12608](https://github.com/dask/dask/pull/12608) | Added security warning documenting unsafe pickle deserialization (RCE) risks in `from_npy_stack` / `to_npy_stack` | Sep 2026 |
 
 ## Featured Production Systems
 
@@ -86,9 +91,15 @@ Built for async remote teams across US/EU time zones — Infrastructure as Code,
 
 ---
 
+## GitHub Activity & Metrics
+
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=iamdpsingh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=F97316&icon_color=EF4444&text_color=E6EDF3" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=iamdpsingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=E6EDF3&langs_count=6&hide=jupyter%20notebook,html,css" height="165" alt="Top languages" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=iamdpsingh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=F97316&icon_color=EF4444&text_color=E6EDF3&border_radius=8" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=iamdpsingh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=E6EDF3&langs_count=6&hide=jupyter%20notebook,html,css&border_radius=8" height="165" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamdpsingh&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=F97316&fire=EF4444&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=F97316&sideLabels=8B949E&dates=8B949E&border_radius=8" height="165" alt="GitHub contribution streak" />
 </p>
 
 <div align="center">
